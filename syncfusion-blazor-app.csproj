@@ -18,8 +18,8 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Syncfusion.Blazor.Schedule" Version="35.1.46" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.1.46" />
+    <PackageReference Include="Syncfusion.Blazor.Schedule" Version="35.2.15" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.15" />
   </ItemGroup>
 
 </Project>

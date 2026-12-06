@@ -4,15 +4,20 @@ This application demonstrates how to perform CRUD operations in the [Blazor Sche
 
 ## Features
 
-* Implement Create, Read, Update, and Delete operations
-* Custom adaptor for flexible data handling
-* Event scheduling and management
-* Data persistence capabilities
+- **Custom adaptor implementation** - Demonstrates how to integrate the Scheduler with custom data services using a custom DataManager adaptor.
+- **Custom CRUD operations** - Implements Create, Read, Update, and Delete operations tailored to specific business and backend requirements.
+- **Flexible data source integration** - Connects the Scheduler to APIs, databases, or third-party services that do not follow standard adaptor formats.
+- **Custom data processing logic** - Enables developers to handle request and response processing according to application-specific needs.
+- **Remote appointment management** - Loads, creates, updates, and deletes appointment data through custom service endpoints.
+- **Advanced data mapping** - Demonstrates mapping Scheduler event fields to custom backend data models and structures.
+- **Seamless data synchronization** - Ensures scheduling data remains synchronized between the Scheduler UI and the server.
+- **Extensible architecture** - Provides a foundation for integrating complex business workflows, validation rules, and service layers.
+- **Syncfusion DataManager integration** - Showcases how to extend Syncfusion DataManager with a custom adaptor for Scheduler data operations.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -25,13 +30,19 @@ This application demonstrates how to perform CRUD operations in the [Blazor Sche
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the (`syncfusion-blazor-app.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-Scheduler-CRUD-using-custom-adaptor
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
